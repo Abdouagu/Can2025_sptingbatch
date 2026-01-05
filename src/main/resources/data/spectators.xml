@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spectators>
+    <spectatorEntry>
+        <spectatorId>SPX20248</spectatorId>
+        <matchId>MCH14</matchId>
+        <entryTime>2025-07-09T20:05:00</entryTime>
+        <gate>Gate A1</gate>
+        <ticketNumber>TK-55236-AGD</ticketNumber>
+        <age>25</age>
+        <nationality>Côte d'Ivoire</nationality>
+        <ticketType>VIP</ticketType>
+        <seatLocation>
+            <tribune>Ouest</tribune>
+            <bloc>D</bloc>
+            <rang>2</rang>
+            <siege>15</siege>
+        </seatLocation>
+    </spectatorEntry>
+    <spectatorEntry>
+        <spectatorId>SPX20246</spectatorId>
+        <matchId>MCH14</matchId>
+        <entryTime>2025-07-09T20:10:00</entryTime>
+        <gate>Gate B1</gate>
+        <ticketNumber>TK-55237-AGD</ticketNumber>
+        <age>28</age>
+        <nationality>Sénégal</nationality>
+        <ticketType>Standard</ticketType>
+        <seatLocation>
+            <tribune>Nord</tribune>
+            <bloc>A</bloc>
+            <rang>11</rang>
+            <siege>6</siege>
+        </seatLocation>
+    </spectatorEntry>
+    <spectatorEntry>
+        <spectatorId>SPX20245</spectatorId>
+        <matchId>MCH15</matchId>
+        <entryTime>2025-07-11T18:30:00</entryTime>
+        <gate>Gate A3</gate>
+        <ticketNumber>TK-55238-AGD</ticketNumber>
+        <age>34</age>
+        <nationality>Maroc</nationality>
+        <ticketType>VIP</ticketType>
+        <seatLocation>
+            <tribune>Est</tribune>
+            <bloc>C</bloc>
+            <rang>4</rang>
+            <siege>12</siege>
+        </seatLocation>
+    </spectatorEntry>
+    <spectatorEntry>
+        <spectatorId>SPX20249</spectatorId>
+        <matchId>MCH15</matchId>
+        <entryTime>2025-07-11T18:35:00</entryTime>
+        <gate>Gate C1</gate>
+        <ticketNumber>TK-55239-AGD</ticketNumber>
+        <age>31</age>
+        <nationality>Cameroun</nationality>
+        <ticketType>Standard</ticketType>
+        <seatLocation>
+            <tribune>Sud</tribune>
+            <bloc>E</bloc>
+            <rang>15</rang>
+            <siege>8</siege>
+        </seatLocation>
+    </spectatorEntry>
+</spectators>

@@ -1,0 +1,82 @@
+[
+  {
+    "spectatorId": "SPX20245",
+    "matchId": "MCH12",
+    "entryTime": "2025-07-05T17:42:10",
+    "gate": "Gate A3",
+    "ticketNumber": "TK-55231-AGD",
+    "age": 34,
+    "nationality": "Maroc",
+    "ticketType": "VIP",
+    "seatLocation": {
+      "tribune": "Est",
+      "bloc": "C",
+      "rang": 4,
+      "siege": 12
+    }
+  },
+  {
+    "spectatorId": "SPX20246",
+    "matchId": "MCH12",
+    "entryTime": "2025-07-05T17:45:30",
+    "gate": "Gate B1",
+    "ticketNumber": "TK-55232-AGD",
+    "age": 28,
+    "nationality": "Sénégal",
+    "ticketType": "Standard",
+    "seatLocation": {
+      "tribune": "Nord",
+      "bloc": "A",
+      "rang": 10,
+      "siege": 5
+    }
+  },
+  {
+    "spectatorId": "SPX20245",
+    "matchId": "MCH13",
+    "entryTime": "2025-07-07T19:15:00",
+    "gate": "Gate A3",
+    "ticketNumber": "TK-55233-AGD",
+    "age": 34,
+    "nationality": "Maroc",
+    "ticketType": "VIP",
+    "seatLocation": {
+      "tribune": "Est",
+      "bloc": "C",
+      "rang": 4,
+      "siege": 13
+    }
+  },
+  {
+    "spectatorId": "SPX20247",
+    "matchId": "MCH13",
+    "entryTime": "2025-07-07T19:20:00",
+    "gate": "Gate C2",
+    "ticketNumber": "TK-55234-AGD",
+    "age": 42,
+    "nationality": "Égypte",
+    "ticketType": "Standard",
+    "seatLocation": {
+      "tribune": "Sud",
+      "bloc": "B",
+      "rang": 8,
+      "siege": 20
+    }
+  },
+  {
+    "spectatorId": "SPX20245",
+    "matchId": "MCH14",
+    "entryTime": "2025-07-09T20:00:00",
+    "gate": "Gate A3",
+    "ticketNumber": "TK-55235-AGD",
+    "age": 34,
+    "nationality": "Maroc",
+    "ticketType": "VIP",
+    "seatLocation": {
+      "tribune": "Est",
+      "bloc": "C",
+      "rang": 4,
+      "siege": 12
+    }
+  }
+]
